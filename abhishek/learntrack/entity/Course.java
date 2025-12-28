@@ -19,7 +19,7 @@ public class Course {
 
     }
     public void setCourseName(String courseName){
-        this.courseName = courseName;
+        this.courseName = courseName;  /* Course Name*/
     }
     public void setDescription(String description){
         this.description = description;
